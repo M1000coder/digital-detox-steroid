@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Screen hours per week",
+  "unit": "h/week",
+  "fields": [
+   {
+    "label": "Screen hours per day",
+    "default": 5.5
+   },
+   {
+    "label": "Days",
+    "default": 7.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Phone pickups per day",
+  "unit": "pickups/day",
+  "fields": [
+   {
+    "label": "Pickups per hour",
+    "default": 9.0
+   },
+   {
+    "label": "Awake hours",
+    "default": 16.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Social media per year",
+  "unit": "days/year",
+  "fields": [
+   {
+    "label": "Minutes per day",
+    "default": 95.0
+   }
+  ],
+  "expr": "a*365/60/24"
+ },
+ {
+  "name": "Notifications per day",
+  "unit": "per day",
+  "fields": [
+   {
+    "label": "Apps notifying",
+    "default": 18.0
+   },
+   {
+    "label": "Notifications per app/day",
+    "default": 6.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Focus time recovered",
+  "unit": "h/week",
+  "fields": [
+   {
+    "label": "Minutes saved per day",
+    "default": 45.0
+   },
+   {
+    "label": "Days",
+    "default": 7.0
+   }
+  ],
+  "expr": "a*b/60"
+ },
+ {
+  "name": "Bedtime screen cut",
+  "unit": "minutes saved",
+  "fields": [
+   {
+    "label": "Bedtime screen (minutes)",
+    "default": 60.0
+   },
+   {
+    "label": "Cut (%)",
+    "default": 50.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "App limit remaining",
+  "unit": "minutes",
+  "fields": [
+   {
+    "label": "Daily limit (minutes)",
+    "default": 120.0
+   },
+   {
+    "label": "Used (minutes)",
+    "default": 84.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Reading instead of scrolling",
+  "unit": "pages/year",
+  "fields": [
+   {
+    "label": "Minutes per day",
+    "default": 20.0
+   },
+   {
+    "label": "Reading speed (words/min)",
+    "default": 220.0
+   },
+   {
+    "label": "Words per page",
+    "default": 250.0
+   }
+  ],
+  "expr": "a*b/c*365"
+ },
+ {
+  "name": "Weekend offline hours",
+  "unit": "h",
+  "fields": [
+   {
+    "label": "Waking hours",
+    "default": 16.0
+   },
+   {
+    "label": "Offline share (%)",
+    "default": 60.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Mobile data per month",
+  "unit": "GB/month",
+  "fields": [
+   {
+    "label": "GB per day",
+    "default": 1.8
+   },
+   {
+    "label": "Days",
+    "default": 30.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Subscriptions per year",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "Subscriptions",
+    "default": 5.0
+   },
+   {
+    "label": "Average monthly price (\u20ac)",
+    "default": 11.0
+   }
+  ],
+  "expr": "a*b*12"
+ },
+ {
+  "name": "Streak completion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Days done",
+    "default": 18.0
+   },
+   {
+    "label": "Goal days",
+    "default": 30.0
+   }
+  ],
+  "expr": "a/b*100"
+ }
+]
